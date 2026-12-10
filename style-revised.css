@@ -186,7 +186,7 @@ a { color: var(--ember-dark); }
   display: grid; gap: 1.5rem; margin-top: 1.5rem;
 }
 .post-grid { grid-template-columns: repeat(2, 1fr); }
-.book-grid { grid-template-columns: repeat(3, 1fr); }
+.book-grid { grid-template-columns: repeat(2, 1fr); }
 .book-card { display: flex; flex-direction: column; }
 .book-card .text-link { margin-top: auto; }
 .card-subtitle { font-family: var(--serif); font-style: italic; font-size: 1.15rem; margin-top: -0.4em; }
